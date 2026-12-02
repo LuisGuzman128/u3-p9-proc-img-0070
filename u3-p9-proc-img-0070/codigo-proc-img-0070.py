@@ -164,3 +164,4 @@ imagen_fusionada = cv2.addWeighted(imagen, 0.6, imagen_b, 0.4, 0)
 guardar_mostrar('14-fusion.jpg', imagen_fusionada)
 
 print('\nPractica terminada! Todos los resultados estan en:', CARPETA_RESULTADOS)
+print("Axel Guzman | NC: 0070 | Lista: 26 (David Bowie)")
