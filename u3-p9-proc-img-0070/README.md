@@ -7,6 +7,7 @@
 ---
 
 ## 1. Estructura de Carpetas y Archivos
+![alt text](image-1.png)
 ```text
 u3-p9-proc-img-0070/
 ├── imagenes-originales/
@@ -202,29 +203,53 @@ Combina la imagen principal (60%) y la secundaria (40%) mediante transparencia p
 ---
 
 ## 5. Salida de Ejecución en Consola
+![alt text](image.png)
 ```text
-Imagen principal leida correctamente (David Bowie - Lista 26).
-Ancho: 640 pixeles
-Alto: 480 pixeles
-Imagen guardada: 00-imagen-original.jpg
-Imagen guardada: 01-traslacion.jpg
-Imagen guardada: 02-rotacion-30-grados.jpg
-Imagen guardada: 02-rotacion-45-grados.jpg
-Imagen guardada: 02-rotacion-75-grados.jpg
-Imagen guardada: 03-volteo-horizontal.jpg
-Imagen guardada: 04-volteo-vertical.jpg
-Imagen guardada: 05-cizallamiento-horizontal.jpg
-Imagen guardada: 06-cizallamiento-vertical.jpg
-Imagen guardada: 07-escalado-acercar.jpg
-Imagen guardada: 08-escalado-alejar.jpg
-Imagen guardada: 09-suma.jpg
-Imagen guardada: 10-resta.jpg
-Imagen guardada: 11-multiplicacion.jpg
-Imagen guardada: 12-division.jpg
-Imagen guardada: 13-enmascaramiento.jpg
-Imagen guardada: 13b-enmascaramiento-rectangular.jpg
-Imagen guardada: 13c-enmascaramiento-triangular.jpg
-Imagen guardada: 14-fusion.jpg
-
+Imagen principal leida correctamente (David Bowie - Lista 26).
+
+Ancho: 640 pixeles
+
+Alto: 480 pixeles
+
+Imagen guardada: 00-imagen-original.jpg
+
+Imagen guardada: 01-traslacion.jpg
+
+Imagen guardada: 02-rotacion-30-grados.jpg
+
+Imagen guardada: 02-rotacion-45-grados.jpg
+
+Imagen guardada: 02-rotacion-75-grados.jpg
+
+Imagen guardada: 03-volteo-horizontal.jpg
+
+Imagen guardada: 04-volteo-vertical.jpg
+
+Imagen guardada: 05-cizallamiento-horizontal.jpg
+
+Imagen guardada: 06-cizallamiento-vertical.jpg
+
+Imagen guardada: 07-escalado-acercar.jpg
+
+Imagen guardada: 08-escalado-alejar.jpg
+
+Imagen guardada: 09-suma.jpg
+
+Imagen guardada: 10-resta.jpg
+
+Imagen guardada: 11-multiplicacion.jpg
+
+Imagen guardada: 12-division.jpg
+
+Imagen guardada: 13-enmascaramiento.jpg
+
+Imagen guardada: 13b-enmascaramiento-rectangular.jpg
+
+Imagen guardada: 13c-enmascaramiento-triangular.jpg
+
+Imagen guardada: 14-fusion.jpg
+
+
+
 Practica terminada! Todos los resultados estan en: C:\IA_Gpo3H\VA-0070\unidad III\u3-p9-proc-img-0070\u3-p9-proc-img-0070\resultados-img-0070
 ```
